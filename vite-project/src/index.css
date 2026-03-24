@@ -1,0 +1,108 @@
+:root {
+  --text: #a8b2d1;
+  --text-h: #ffffff;
+  --bg: #0a0a0f;
+  --bg-gradient: radial-gradient(circle at top, #1a1a2e 0%, #0a0a0f 100%);
+  --border: rgba(157, 78, 221, 0.2);
+  --code-bg: #111118;
+  --accent: #c77dff;
+  --accent-dark: #9d4edd;
+  --accent-glow: 0 0 15px rgba(157, 78, 221, 0.4);
+  --accent-bg: rgba(157, 78, 221, 0.1);
+  --accent-border: rgba(157, 78, 221, 0.5);
+  
+  --glass-bg: rgba(20, 20, 30, 0.4);
+  --glass-border: 1px solid rgba(255, 255, 255, 0.05);
+  --glass-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+
+  --sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --heading: 'Orbitron', 'Inter', system-ui, sans-serif;
+  --mono: ui-monospace, Consolas, monospace;
+
+  font: 16px/1.5 var(--sans);
+  letter-spacing: 0.5px;
+  color-scheme: dark;
+  color: var(--text);
+  background: var(--bg);
+  background-image: var(--bg-gradient);
+  background-attachment: fixed;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+@media (max-width: 1024px) {
+  :root {
+    font-size: 15px;
+  }
+}
+
+/* Optional light mode override but kept dark to enforce aesthetic */
+@media (prefers-color-scheme: light) {
+  /* Site design is strictly cyber-luxury */
+}
+
+#social .button-icon {
+  filter: invert(1) brightness(2);
+}
+
+body {
+  margin: 0;
+}
+
+#root {
+  width: 1126px;
+  max-width: 100%;
+  margin: 0 auto;
+  text-align: center;
+  border-inline: 1px solid var(--border);
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+}
+
+h1,
+h2 {
+  font-family: var(--heading);
+  font-weight: 500;
+  color: var(--text-h);
+}
+
+h1 {
+  font-size: 56px;
+  letter-spacing: -1.68px;
+  margin: 32px 0;
+  @media (max-width: 1024px) {
+    font-size: 36px;
+    margin: 20px 0;
+  }
+}
+h2 {
+  font-size: 24px;
+  line-height: 118%;
+  letter-spacing: -0.24px;
+  margin: 0 0 8px;
+  @media (max-width: 1024px) {
+    font-size: 20px;
+  }
+}
+p {
+  margin: 0;
+}
+
+code,
+.counter {
+  font-family: var(--mono);
+  display: inline-flex;
+  border-radius: 4px;
+  color: var(--text-h);
+}
+
+code {
+  font-size: 15px;
+  line-height: 135%;
+  padding: 4px 8px;
+  background: var(--code-bg);
+}

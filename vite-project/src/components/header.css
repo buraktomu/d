@@ -1,0 +1,29 @@
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.bakiye-badge {
+  background: #16213e;
+  border: 2px solid #2ecc71;
+  color: #2ecc71;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-weight: bold;
+  font-size: 0.95rem;
+}
+
+.logout-btn {
+  padding: 8px 16px;
+  background: #e94560;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  text-decoration: none;
+  transition: background 0.2s;
+}
+
+.logout-btn:hover { background: #c73652; }

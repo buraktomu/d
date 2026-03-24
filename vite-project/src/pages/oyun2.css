@@ -1,0 +1,186 @@
+.oyun2-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  padding: 32px 20px;
+  min-height: 80vh;
+}
+
+.oyun2-title {
+  font-size: 2.5rem;
+  color: #e94560;
+  letter-spacing: 6px;
+  font-weight: 900;
+}
+
+/* --- Setup --- */
+.setup-panel {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  width: 100%;
+  max-width: 500px;
+}
+
+.bakiye-info {
+  font-size: 1.1rem;
+  color: #aaa;
+}
+.bakiye-info span { color: #2ecc71; font-weight: bold; font-size: 1.3rem; }
+
+.setup-section { width: 100%; }
+.setup-section h3 {
+  font-size: 1rem;
+  color: #aaa;
+  letter-spacing: 1px;
+  margin-bottom: 12px;
+  text-transform: uppercase;
+}
+
+.zorluk-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.zorluk-card {
+  background: #0f3460;
+  border: 2px solid #1a4a8a;
+  border-radius: 12px;
+  padding: 16px 10px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.2s;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.zorluk-card:hover { border-color: #e94560; transform: translateY(-2px); }
+.zorluk-card.active { border-color: #e94560; background: #1a1a3e; }
+.zorluk-label { font-size: 1rem; font-weight: bold; }
+.zorluk-carpan { font-size: 0.9rem; color: #2ecc71; font-weight: bold; }
+.zorluk-aciklama { font-size: 0.75rem; color: #aaa; }
+
+.bet-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+.bet-card {
+  background: #0f3460;
+  border: 2px solid #1a4a8a;
+  border-radius: 10px;
+  padding: 14px 8px;
+  text-align: center;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 1rem;
+  transition: all 0.2s;
+}
+.bet-card:hover { border-color: #e94560; }
+.bet-card.active { border-color: #2ecc71; background: #1a3e2e; color: #2ecc71; }
+.bet-card.disabled { opacity: 0.4; cursor: not-allowed; }
+
+.kazanc-preview {
+  font-size: 1rem;
+  color: #aaa;
+}
+.kazanc-preview span { color: #2ecc71; font-weight: bold; font-size: 1.2rem; }
+
+.baslat-btn {
+  padding: 14px 40px;
+  background: #e94560;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.2s;
+  letter-spacing: 1px;
+}
+.baslat-btn:hover { background: #c73652; transform: scale(1.03); }
+.baslat-btn:disabled { background: #555; cursor: not-allowed; transform: none; }
+
+/* --- Board --- */
+.playing-panel, .result-panel {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.game-status {
+  font-size: 1.2rem;
+  font-weight: bold;
+  min-height: 32px;
+}
+.thinking { color: #f1c40f; }
+.win-text { color: #2ecc71; }
+.lose-text { color: #e94560; }
+.draw-text { color: #f1c40f; }
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, 100px);
+  grid-template-rows: repeat(3, 100px);
+  gap: 8px;
+}
+
+.cell {
+  width: 100px;
+  height: 100px;
+  background: #0f3460;
+  border: 2px solid #1a4a8a;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2.5rem;
+  font-weight: 900;
+  cursor: pointer;
+  transition: all 0.15s;
+  user-select: none;
+}
+.cell:hover:not(.filled) { background: #16426e; transform: scale(1.05); }
+.x-cell { color: #e94560; }
+.o-cell { color: #3498db; }
+.win-cell { background: #1a3e2e !important; border-color: #2ecc71 !important; }
+
+.game-info-bar {
+  display: flex;
+  gap: 24px;
+  font-size: 0.9rem;
+  color: #aaa;
+  background: #0f3460;
+  padding: 10px 24px;
+  border-radius: 20px;
+}
+
+.vazgec-btn {
+  padding: 8px 24px;
+  background: transparent;
+  color: #aaa;
+  border: 2px solid #333;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.vazgec-btn:hover { border-color: #e94560; color: #e94560; }
+
+/* --- Result --- */
+.result-badge {
+  font-size: 1.4rem;
+  font-weight: bold;
+  padding: 16px 32px;
+  border-radius: 12px;
+}
+.result-badge.win { background: #1a3e2e; border: 2px solid #2ecc71; color: #2ecc71; }
+.result-badge.lose { background: #3e1a1a; border: 2px solid #e94560; color: #e94560; }
+.result-badge.draw { background: #3e3a1a; border: 2px solid #f1c40f; color: #f1c40f; }
+
+.result-board .cell { cursor: default; }
+.result-actions { display: flex; gap: 16px; }

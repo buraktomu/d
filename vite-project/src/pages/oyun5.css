@@ -1,0 +1,194 @@
+.oyun5-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  padding: 32px 20px;
+}
+
+.oyun5-title {
+  font-size: 2.5rem;
+  color: #3498db;
+  letter-spacing: 4px;
+  font-weight: 900;
+}
+
+.oyun5-setup {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  width: 100%;
+  max-width: 500px;
+}
+
+.bakiye-info { font-size: 1.1rem; color: #aaa; }
+.bakiye-info span { color: #2ecc71; font-weight: bold; font-size: 1.3rem; }
+
+.setup-section { width: 100%; }
+.setup-section h3 {
+  font-size: 0.9rem;
+  color: #aaa;
+  letter-spacing: 1px;
+  margin-bottom: 12px;
+  text-transform: uppercase;
+}
+
+.zorluk-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+.zorluk-card {
+  background: #0f3460;
+  border: 2px solid #1a4a8a;
+  border-radius: 12px;
+  padding: 16px 10px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.2s;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.zorluk-card:hover { border-color: #3498db; transform: translateY(-2px); }
+.zorluk-card.active { border-color: #3498db; background: #1a1a3e; }
+.zorluk-label { font-size: 1rem; font-weight: bold; }
+.zorluk-carpan { font-size: 0.9rem; color: #2ecc71; font-weight: bold; }
+.zorluk-aciklama { font-size: 0.75rem; color: #aaa; }
+
+.bet-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+.bet-card {
+  background: #0f3460;
+  border: 2px solid #1a4a8a;
+  border-radius: 10px;
+  padding: 14px 8px;
+  text-align: center;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.2s;
+}
+.bet-card:hover { border-color: #3498db; }
+.bet-card.active { border-color: #2ecc71; background: #1a3e2e; color: #2ecc71; }
+.bet-card.disabled { opacity: 0.4; cursor: not-allowed; }
+
+.kural-box {
+  background: #0f3460;
+  border: 2px solid #1a4a8a;
+  border-radius: 12px;
+  padding: 16px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 100%;
+  font-size: 0.9rem;
+  color: #ccc;
+  line-height: 1.6;
+}
+
+.baslat-btn {
+  padding: 14px 40px;
+  background: #3498db;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.baslat-btn:hover { background: #2980b9; transform: scale(1.03); }
+.baslat-btn:disabled { background: #555; cursor: not-allowed; transform: none; }
+
+.playing-panel {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.hud {
+  display: flex;
+  gap: 20px;
+  background: #0f3460;
+  padding: 12px 24px;
+  border-radius: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+}
+
+.sure-badge {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #2ecc71;
+  transition: color 0.3s;
+}
+.sure-badge.urgent {
+  color: #e94560;
+  animation: pulse 0.5s infinite alternate;
+}
+@keyframes pulse { from { opacity: 1; } to { opacity: 0.4; } }
+
+.hud-item { font-size: 0.95rem; color: #aaa; }
+.hud-item span { color: #fff; font-weight: bold; }
+
+.kilit-ilerleme {
+  display: flex;
+  gap: 12px;
+  font-size: 1.8rem;
+}
+
+.kilit-dot {
+  transition: all 0.3s;
+  filter: grayscale(0.5);
+}
+.kilit-dot.aktif {
+  filter: none;
+  animation: bounce 0.5s infinite alternate;
+}
+.kilit-dot.acik {
+  filter: none;
+}
+@keyframes bounce { from { transform: scale(1); } to { transform: scale(1.2); } }
+
+.oyun5-canvas {
+  border-radius: 16px;
+  border: 3px solid #1a4a8a;
+  cursor: pointer;
+  max-width: 100%;
+  transition: transform 0.08s;
+  margin-left: 200px;
+}
+.oyun5-canvas:hover { border-color: #3498db; }
+
+.vazgec-btn {
+  padding: 8px 24px;
+  background: transparent;
+  color: #aaa;
+  border: 2px solid #333;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.vazgec-btn:hover { border-color: #e94560; color: #e94560; }
+
+.result-panel {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.result-badge {
+  font-size: 1.4rem;
+  font-weight: bold;
+  padding: 16px 32px;
+  border-radius: 12px;
+}
+.result-badge.win { background: #1a3e2e; border: 2px solid #2ecc71; color: #2ecc71; }
+.result-badge.lose { background: #3e1a1a; border: 2px solid #e94560; color: #e94560; }
